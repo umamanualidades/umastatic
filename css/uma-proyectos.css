@@ -1,0 +1,45 @@
+.uma-proyecto,
+.uma-imprimible {
+  border: 1px solid #d5dedf;
+  border-radius: 0.6rem;
+  margin: 1.5rem 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+.uma-proyecto {
+  background-color: #f7faf9;
+}
+
+.uma-imprimible {
+  background-color: #fffaf1;
+}
+
+.uma-proyecto h2:first-child,
+.uma-imprimible h2:first-child {
+  margin-top: 0;
+}
+
+.uma-proyecto ol,
+.uma-proyecto ul,
+.uma-imprimible ol,
+.uma-imprimible ul {
+  padding-inline-start: 1.5em;
+}
+
+.uma-proyecto img,
+.uma-imprimible img {
+  height: auto;
+  max-width: 100%;
+}
+
+.uma-proyecto a,
+.uma-imprimible a {
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+}
+
+.uma-proyecto a:focus-visible,
+.uma-imprimible a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
